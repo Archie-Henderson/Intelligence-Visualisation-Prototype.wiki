@@ -1,0 +1,1 @@
+This repository contains a project made by University of Glasgow students for their 3rd year group project. The client was SAS, and the project is a prototype of a system the ingests documents from the police, extracts data from them, and displays that data in a graph.
